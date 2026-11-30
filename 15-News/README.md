@@ -1,10 +1,11 @@
 # 15-News · AI 资讯索引（MOC）
 
 > 本文件由每日任务自动维护，作为资讯分区的检索入口。
-> 最后更新：2026-11-29
+> 最后更新：2026-11-30
 
 ## 📅 日报（每日 09:00 更新）
 
+- [2026-11-30 · AI资讯日报](2026-11-30-AI资讯日报.md) —— 11月收官：Victory-NVIDIA 9.4k(五天)；llm.asm 3.7k；windows-xxx刷星集群扩大确证(6+成员)；明日首期月报
 - [2026-11-29 · AI资讯日报](2026-11-29-AI资讯日报.md) —— Victory-NVIDIA一天翻倍至7.0k(DLSS可玩成最大分支)；llm.asm=纯NASM跑Qwen3推理；疑似批量刷星windows-xxx集群甄别
 - [2026-11-28 · AI资讯日报](2026-11-28-AI资讯日报.md) —— GTA6 PC移植里程碑(Victory-NVIDIA DLSS 26-30fps可玩/mandy组织化续作/ScarlettPort)；opengame面向Agent游戏引擎；deslop-please去AI slop工具
 - [2026-11-27 · AI资讯日报](2026-11-27-AI资讯日报.md) —— "AI让自托管再次好玩"(HN 249)；Forbes:美政府遭AI网络攻击；GTA6生态三极(VIctory 13.4k/victory-fork 3.3k/portwatch 5.8k)；KuroCat中文AI桌宠上榜
