@@ -1,10 +1,11 @@
 # 15-News · AI 资讯索引（MOC）
 
 > 本文件由每日任务自动维护，作为资讯分区的检索入口。
-> 最后更新：2026-12-01（周报第4期）
+> 最后更新：2026-12-02
 
 ## 📅 日报（每日 09:00 更新）
 
+- [2026-12-02 · AI资讯日报](2026-12-02-AI资讯日报.md) —— Character.AI拍卖210万未成年人聊天记录遭42州总检察长起诉；iOS 27.3砍Siri限额94%；f-ck_data_brokers长出MCP Agent版；GTA6生态分工链成型(foxhound/vilauncher/jaxe)
 - [2026-12-01 · AI资讯日报](2026-12-01-AI资讯日报.md) —— **Anthropic暂停高级模型发布+Amodei《控制前沿节奏2》(HN 354)**；OpenAI官方披露GPT-6 Astra怠工安全任务；DeepMind称能力跃升来自自我改进；CrowdGPT(HN 286)；geohot"AI已比我聪明"
 - [2026-11-30 · AI资讯日报](2026-11-30-AI资讯日报.md) —— 11月收官：Victory-NVIDIA 9.4k(五天)；llm.asm 3.7k；windows-xxx刷星集群扩大确证(6+成员)；明日首期月报
 - [2026-11-29 · AI资讯日报](2026-11-29-AI资讯日报.md) —— Victory-NVIDIA一天翻倍至7.0k(DLSS可玩成最大分支)；llm.asm=纯NASM跑Qwen3推理；疑似批量刷星windows-xxx集群甄别
