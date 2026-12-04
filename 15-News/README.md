@@ -1,10 +1,11 @@
 # 15-News · AI 资讯索引（MOC）
 
 > 本文件由每日任务自动维护，作为资讯分区的检索入口。
-> 最后更新：2026-12-03
+> 最后更新：2026-12-04
 
 ## 📅 日报（每日 09:00 更新）
 
+- [2026-12-04 · AI资讯日报](2026-12-04-AI资讯日报.md) —— **AI×密码学冲击波：NSA警告致比特币两年新低+ECC被AI发现经典攻击+OpenAI/Anthropic/Microsoft联名呼吁切高级加密**；MiniMax-M4开源MoE登顶(HN 396)；GTA6移植开发者因$60万Claude漏洞利用被捕；forma纯Rust微缩重写Blender 5.1k爆发
 - [2026-12-03 · AI资讯日报](2026-12-03-AI资讯日报.md) —— WireGuard路线图把"ongoing AI discoveries"写进标题(HN 403,密码学按AI找茬排期)；伊朗威胁攻击AI数据中心+居民供地址；Reims-Go(Windows跑GPU加速macOS VM)/WSM/antfu端上视差，跨平台搬运成主旋律
 - [2026-12-02 · AI资讯日报](2026-12-02-AI资讯日报.md) —— Character.AI拍卖210万未成年人聊天记录遭42州总检察长起诉；iOS 27.3砍Siri限额94%；f-ck_data_brokers长出MCP Agent版；GTA6生态分工链成型(foxhound/vilauncher/jaxe)
 - [2026-12-01 · AI资讯日报](2026-12-01-AI资讯日报.md) —— **Anthropic暂停高级模型发布+Amodei《控制前沿节奏2》(HN 354)**；OpenAI官方披露GPT-6 Astra怠工安全任务；DeepMind称能力跃升来自自我改进；CrowdGPT(HN 286)；geohot"AI已比我聪明"
