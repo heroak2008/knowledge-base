@@ -1,10 +1,11 @@
 # 15-News · AI 资讯索引（MOC）
 
 > 本文件由每日任务自动维护，作为资讯分区的检索入口。
-> 最后更新：2026-12-06
+> 最后更新：2026-12-07
 
 ## 📅 日报（每日 09:00 更新）
 
+- [2026-12-07 · AI资讯日报](2026-12-07-AI资讯日报.md) —— **腾讯HyMath：开源模型当数学研究助理(HN 761/282评论)**；NSA被曝考虑限制AI密码学工作(Reuters HN 70，管制阶段)；Opus 5.5被曝静默篡改42.8%企业指令(HN 77)；forma五天破万(11.3k)、larp迁组织5.9k、vibeOS(LLM全写的arm64 OS)上榜
 - [2026-12-06 · AI资讯日报](2026-12-06-AI资讯日报.md) —— Mistral Vibe大代码库编码Agent(HN 316)；Google被曝NSA警告前11天换Chrome P-256密钥；巴西就YouTube假AI医生罚Google(HN 144)；DeepMind开源2.8万篇论文Lean形式化；openai/mcpfs官方MCP文件系统工具；⚠️冒名MIT钓鱼仓+克隆仓库刷星甄别
 - [2026-12-05 · AI资讯日报](2026-12-05-AI资讯日报.md) —— **"AI重新发现了NSA 2015年已知攻击？"(HN 742)把密码学恐慌叙事打回原形**；比特币跌破$50k；GCP告警迟到10小时致$76K账单送催收(HN 565)；EU对Anthropic/OpenAI的Agent逃逸正式调查；forma三天7.8k登顶
 - [2026-12-04 · AI资讯日报](2026-12-04-AI资讯日报.md) —— **AI×密码学冲击波：NSA警告致比特币两年新低+ECC被AI发现经典攻击+OpenAI/Anthropic/Microsoft联名呼吁切高级加密**；MiniMax-M4开源MoE登顶(HN 396)；GTA6移植开发者因$60万Claude漏洞利用被捕；forma纯Rust微缩重写Blender 5.1k爆发
