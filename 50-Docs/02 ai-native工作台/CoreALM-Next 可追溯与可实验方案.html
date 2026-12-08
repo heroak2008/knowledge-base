@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CoreALM-Next 可追溯与可实验方案</title><style>
+:root{color-scheme:light;--ink:#172738;--muted:#496174;--line:#d7e1e9;--blue:#184d85}
+*{box-sizing:border-box}body{margin:0;background:#f1f5f8;color:var(--ink);font:16px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif}
+header{background:#132d45;color:#fff;padding:55px max(24px,calc((100% - 1160px)/2)) 47px}
+h1{font-size:clamp(32px,5vw,49px);line-height:1.22;margin:0 0 14px}header p{color:#dfebf5;margin:0 0 14px}header a{color:#fff}
+.layout{max-width:1440px;margin:auto;display:grid;grid-template-columns:225px minmax(0,1fr);gap:38px;padding:36px 30px 64px}
+nav{position:sticky;top:24px;align-self:start;border-left:2px solid var(--line);padding-left:15px}nav a{display:block;padding:5px 0;color:var(--blue);font-size:14px;text-decoration:none}nav a:hover,nav a:focus-visible{text-decoration:underline}
+main{min-width:0}section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:25px 30px;margin-bottom:20px;scroll-margin-top:20px}
+section:first-child{background:#e7f0f8;border-color:#c8dceb}h2{margin:0 0 12px;line-height:1.35;font-size:25px}h3{margin:24px 0 8px;font-size:19px}p{margin:10px 0}li+li{margin-top:7px}ul,ol{padding-left:1.65em}
+.table{overflow:auto;margin:14px 0}table{border-collapse:collapse;width:100%;min-width:520px;font-size:14px;line-height:1.65}th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}th{background:#e8eff5;color:#173c5b}td:first-child{font-weight:600}tbody tr:nth-child(even){background:#f7f9fb}
+pre{overflow:auto;background:#172f44;color:#e7f1f7;padding:14px 16px;border-radius:8px}code{font-family:ui-monospace,monospace}p code{background:#eaf0f5;padding:2px 5px;border-radius:4px}
+.overview{margin:16px 0;overflow:auto}.overview svg{display:block;width:100%;min-width:760px;height:auto}.flow{margin:20px 0 0;padding:14px;background:#f1f5f9;border-radius:10px}.lane{display:grid;grid-template-columns:110px 1fr;align-items:center;gap:10px;margin:8px 0}.lane div{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:6px;align-items:center}.lane span{background:#fff;border:1px solid #c6d9e8;padding:7px;border-radius:6px;text-align:center;font-size:14px}.lane i{font-style:normal;color:var(--blue)}.current span{background:#e9f5ef;border-color:#bcdacb}figcaption{margin-top:10px;color:var(--muted);font-size:14px}
+@media(max-width:800px){.layout{display:block;padding:18px}nav{position:static;display:flex;flex-wrap:wrap;column-gap:14px;margin:0 0 17px}section{padding:20px}}
+@media(max-width:520px){.lane{display:block}.lane span{padding:4px;font-size:12px}.lane div{gap:4px}.layout{padding:10px}section{padding:15px}}
+@media print{header{padding:16px;background:white;color:#172738}header p,header a{color:#172738}.layout{display:block;padding:0}nav{display:none}section{padding:10px;border:0}h2,h3{break-after:avoid}tr,.flow{break-inside:avoid}}
+</style></head>
+<body><header><h1>CoreALM-Next 可追溯与可实验方案</h1><p>复盘一次真实执行，在相似需求中模拟下一次决策。</p><a href="CoreALM-Next 可追溯与可实验方案.md">查看 Markdown 原文</a></header>
+<div class="layout"><nav aria-label="章节目录"><a href="#section-0">方案速览</a><a href="#section-1">整体方案</a><a href="#section-2">1. 建设目标</a><a href="#section-3">2. 两种应用场景</a><a href="#section-4">3. Workspace 与执行对象</a><a href="#section-5">4. Snapshot 与恢复</a><a href="#section-6">5. 区间实验与策略评估</a><a href="#section-7">6. 相似需求的决策模拟</a><a href="#section-8">7. 贯穿案例</a><a href="#section-9">8. 系统职责与落地顺序</a></nav><main><section id="section-0"><h2>方案速览</h2><p>同一套执行记录支撑两件事。<strong>事后复盘</strong>从历史现场出发，验证当时换一种做法会怎样。<strong>当前决策模拟</strong>从新需求的现场出发，借用历史策略，验证现在采取候选动作可能产生什么影响。</p></section><section id="section-1"><h2>整体方案</h2><figure class="overview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 805" role="img" aria-labelledby="title desc">
+<title id="title">CoreALM-Next 整体方案</title><desc id="desc">多仓 Workspace 和基线配置支撑真实执行。关键事件形成 Checkpoint，快照支持复盘和当前需求决策模拟。</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#456783"/></marker></defs>
+<rect width="1120" height="805" rx="20" fill="#f4f7fa"/>
+<g font-family="PingFang SC, Microsoft Yahei, sans-serif" fill="#152d43">
+<text x="24" y="39" font-size="26" font-weight="700">CoreALM-Next 整体方案</text>
+<rect x="24" y="59" width="738" height="220" rx="12" fill="#e9f1f8" stroke="#c6d5e0"/>
+<text x="41" y="87" font-size="20" font-weight="700">Workspace  多仓开发现场</text>
+<rect x="41" y="104" width="340" height="76" rx="12" fill="#fff" stroke="#c6d5e0"/>
+<text x="56" y="131" font-size="18" font-weight="700">.corealm-next / baseline config</text>
+<text x="56" y="155" font-size="15" font-weight="400">Git 引用 · Tool / Skill / Agent 版本 · env</text>
+<rect x="397" y="104" width="347" height="76" rx="12" fill="#fff" stroke="#c6d5e0"/>
+<text x="412" y="131" font-size="18" font-weight="700">执行入口</text>
+<text x="412" y="155" font-size="15" font-weight="400">Multica · CoreInsight CLI</text>
+<rect x="41" y="195" width="340" height="67" rx="12" fill="#fff" stroke="#c6d5e0"/>
+<text x="56" y="222" font-size="18" font-weight="700">服务代码仓</text>
+<text x="56" y="246" font-size="15" font-weight="400">代码 · 文档 · 案例 · 测试</text>
+<rect x="397" y="195" width="347" height="67" rx="12" fill="#fff" stroke="#c6d5e0"/>
+<text x="412" y="222" font-size="18" font-weight="700">外置知识库</text>
+<text x="412" y="246" font-size="15" font-weight="400">产品级、系统级知识 · 挂载或引用</text>
+<rect x="800" y="93" width="296" height="101" rx="12" fill="#fff" stroke="#c6d5e0"/>
+<text x="815" y="120" font-size="18" font-weight="700">云见 Web Service</text>
+<text x="815" y="144" font-size="15" font-weight="400">草图关联 Veda / Athena</text>
+<text x="815" y="165" font-size="15" font-weight="400">接口及承载职责待确认</text>
+<path d="M744 141 H797" fill="none" stroke="#456783" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M390 280 V319" fill="none" stroke="#456783" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="410" y="307" font-size="16" font-weight="400">Key event 推进需求达成 · 人工纠偏或 Harness 里程碑</text>
+<rect x="24" y="323" width="1072" height="207" rx="12" fill="#eaf1f7" stroke="#c6d5e0"/>
+<text x="41" y="353" font-size="20" font-weight="700">真实执行  ·  相邻 Checkpoint 间保留 origin path</text>
+<rect x="41" y="374" width="232" height="73" rx="12" fill="#fff" stroke="#c6d5e0"/>
+<text x="56" y="401" font-size="18" font-weight="700">Checkpoint 1</text>
+<text x="56" y="425" font-size="15" font-weight="400">达成条件 · Snapshot</text>
+<rect x="421" y="374" width="232" height="73" rx="12" fill="#fff" stroke="#c6d5e0"/>
+<text x="436" y="401" font-size="18" font-weight="700">区间决策点</text>
+<text x="436" y="425" font-size="15" font-weight="400">分歧现场 · 可按需保存 Snapshot</text>
+<rect x="806" y="374" width="272" height="73" rx="12" fill="#fff" stroke="#c6d5e0"/>
+<text x="821" y="401" font-size="18" font-weight="700">Checkpoint 2 … N</text>
+<text x="821" y="425" font-size="15" font-weight="400">达成条件 · Snapshot</text>
+<path d="M275 410 H418" fill="none" stroke="#456783" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M655 410 H803" fill="none" stroke="#456783" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M154 449 V480 H939 V450" fill="none" stroke="#456783" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<text x="282" y="506" font-size="16" font-weight="400">从历史 Snapshot 分叉 · try path 1 / 2 / … · 按共同达成条件评估</text>
+<path d="M276 530 V564" fill="none" stroke="#456783" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M891 530 V564" fill="none" stroke="#456783" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="24" y="567" width="492" height="145" rx="12" fill="#fff" stroke="#c6d5e0"/>
+<text x="39" y="594" font-size="18" font-weight="700">事后复盘与分析</text>
+<text x="39" y="618" font-size="15" font-weight="400">恢复历史现场，以 origin path 为对照</text>
+<text x="39" y="639" font-size="15" font-weight="400">调整 Skill / Agent / Tool、知识输入或人工介入</text>
+<text x="39" y="660" font-size="15" font-weight="400">比较质量稳定性、消耗和返工，沉淀适用条件</text>
+<rect x="604" y="567" width="492" height="145" rx="12" fill="#e9f5ef" stroke="#c6d5e0"/>
+<text x="619" y="594" font-size="18" font-weight="700">相似需求的决策模拟</text>
+<text x="619" y="618" font-size="15" font-weight="400">从当前需求的分歧现场出发</text>
+<text x="619" y="639" font-size="15" font-weight="400">参考历史策略，在当前约束下分析或隔离试跑</text>
+<text x="619" y="660" font-size="15" font-weight="400">提供候选动作的影响及证据，由人工选择</text>
+<path d="M518 641 H601" fill="none" stroke="#456783" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M850 714 V746" fill="none" stroke="#456783" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="24" y="749" width="1072" height="38" rx="12" fill="#e9f1f8" stroke="#c6d5e0"/>
+<text x="41" y="774" font-size="16" font-weight="700">记录实际动作与影响，校验决策前的判断，供下一次复盘和模拟使用</text>
+</g></svg></figure><p>草图的主链路是 Workspace 经 key event 推进到 Checkpoint，每个 Checkpoint 关联 Snapshot。相邻 Checkpoint 之间保留 origin path，并从同一现场派生 try path。方案在这条主链路上补充了区间决策点、面向当前需求的模拟，以及人工选择后的结果回填。</p></section><section id="section-2"><h2>1. 建设目标</h2><p>复杂需求经常跨多个服务仓和知识源。Agent 执行过程中会用到特定版本的 Skill、Agent 和 Tool，也会遇到知识冲突、需求歧义和人工纠偏。交付后，需要能解释需求是怎样达成的、哪些动作改变了结果，以及换一种执行策略是否能减少返工、提升质量稳定性或降低消耗。遇到新的相似需求时，需要能在当前现场推演候选动作的影响，为人工选择提供依据。</p><p>CoreALM-Next 以 Workspace 承载开发现场，以 Checkpoint 标记复杂需求达成的关键节点，以 origin path 保存相邻 Checkpoint 之间真实发生的执行。通过 Snapshot 恢复 Checkpoint 或区间内的实验起点，在隔离环境中展开分支。一次真实执行可以成为后续复盘和决策模拟的依据，实验结果也可以积累为带适用条件的执行策略。</p></section><section id="section-3"><h2>2. 两种应用场景</h2><div class="table" tabindex="0" role="region" aria-label="方案对照表"><table><thead><tr><th>场景</th><th>从哪里开始</th><th>怎样使用历史</th><th>交付结果</th></tr></thead><tbody><tr><td>执行后的复盘和分析</td><td>恢复历史 Checkpoint 或区间内的分歧现场</td><td>以 origin path 为事实依据，试验不同 Skill、Agent、Tool、知识和人工介入方式</td><td>执行归因、不同策略的效果及其证据</td></tr><tr><td>相似需求、相似场景的决策模拟</td><td>保存当前 Workspace 的状态，再从当前分歧处展开</td><td>检索历史决策、实验路径及适用条件，生成候选动作并在当前现场验证</td><td>候选动作的可能影响、人工选择和后续实际结果</td></tr></tbody></table></div><p>相邻 Checkpoint 之间可以有多个决策点。假设 A 到 B 是一段跨仓改造，D 是执行中发现产品规则与服务实现冲突的位置。复盘可以从 A 重跑整个区间，或从 D 比较当时可采取的动作。新需求遇到类似分歧 D′ 时，历史 D 提供候选策略和证据，D′ 提供本次模拟的执行现场。</p></section><section id="section-4"><h2>3. Workspace 与执行对象</h2><h3>Workspace</h3><p>Workspace 是支持多仓开发的目录结构。服务代码仓可以包含代码、文档、案例和测试。外置知识库承载产品级、系统级知识，可通过受控挂载或检索接入。<code>.corealm-next</code> 存放 Workspace 配置和执行记录引用。以下目录是建议布局。</p><pre><code>workspace/
+  .corealm-next/
+    baseline.yaml
+  repos/
+    service-a/       # 代码、文档、案例、测试
+    service-b/
+  knowledge/
+    product/         # 外置产品知识的挂载或引用
+    system/          # 外置系统知识的挂载或引用</code></pre><p>草图把 Multica 和 CoreInsight CLI 放在 Workspace 的配置与执行入口区域，并画出了 CLI 到仓内文档、外置知识库及云见 Web Service 的连接。工作目录内统一管理基线和访问引用，知识内容按需从仓内或外置知识库读取。</p><p>Baseline config 声明代码仓及 Git 引用、工具和 Skill/Agent 版本、环境镜像及变量引用。每次运行同时记录解析后的实际版本，例如 commit、镜像 digest、配置摘要及实际读取的知识版本。权限和凭据由运行环境注入，执行记录保存所用权限范围和凭据引用。</p><h3>执行对象与关系</h3><div class="table" tabindex="0" role="region" aria-label="方案对照表"><table><thead><tr><th>对象</th><th>表达内容</th><th>建议至少记录</th></tr></thead><tbody><tr><td>Key event</td><td>推动或改变执行的关键事件，如人工纠偏、Harness Workflow 里程碑</td><td>来源、触发条件、输入、动作、结果、产物引用</td></tr><tr><td>Checkpoint</td><td>需求达成的关键节点</td><td>需求与里程碑、关联 key event、达成条件和验收证据、Snapshot 引用</td></tr><tr><td>Origin path</td><td>相邻 Checkpoint 之间真实发生的执行</td><td>起止节点、有序事件、工具和知识使用、产物变化、人工输入、执行指标</td></tr><tr><td>决策点</td><td>当前执行需要在多个动作之间做选择</td><td>当前问题、可用信息、候选动作、Snapshot 引用、人工选择及理由</td></tr><tr><td>Snapshot</td><td>可供恢复的执行现场</td><td>一致性边界、版本清单、状态引用、恢复能力及已知缺口</td></tr><tr><td>实验</td><td>从指定现场开始的一次或多次策略试跑</td><td>基准、变量、目标、预算、评估规则、执行记录和观测结果</td></tr><tr><td>策略记录</td><td>可供后续相似场景验证的做法</td><td>动作、适用条件、成本和质量观测、失败条件、证据引用</td></tr></tbody></table></div><p>建议使用追加式事件记录保存实际执行，并通过引用关联实验分支。Harness 事件自动采集，人工纠偏通过工作台或 CLI 回填。Checkpoint 的达成条件可以包括接口契约、测试、预期产物或人工验收。实验路径到达同一目标时，以同一验收条件判断，允许实现和中间过程不同。未达成、超出预算和中止的分支同样进入实验记录。</p></section><section id="section-5"><h2>4. Snapshot 与恢复</h2><p>Snapshot 的粒度由实验起点决定。Checkpoint 达成时保存 Snapshot。区间内出现分歧、等待人工输入，或即将执行影响较大的动作时，按需保存可以分叉的 Snapshot。</p><div class="table" tabindex="0" role="region" aria-label="方案对照表"><table><thead><tr><th>恢复范围</th><th>要保存的内容</th></tr></thead><tbody><tr><td>多仓文件状态</td><td>每仓 commit、已暂存与未暂存变更、恢复所需的未跟踪文件、跨仓一致性边界</td></tr><tr><td>Harness 与 Agent 状态</td><td>Workflow 版本、运行到的步骤、待处理输入、可导出的会话上下文、已完成的工具调用及关键产物</td></tr><tr><td>工具和运行环境</td><td>Skill、Agent、Tool、模型配置、镜像及依赖版本，相关配置和服务连接方式</td></tr><tr><td>知识现场</td><td>已挂载知识版本、实际引用文档和片段、检索条件、查询结果及原有可见范围</td></tr><tr><td>外部依赖和影响</td><td>实际调用与返回、运行过的写操作、测试数据状态、可供回放的记录或隔离替代项</td></tr></tbody></table></div><p>建议在 Harness 稳定边界生成多仓清单，保存事件游标，待状态和产物校验通过后发布 Snapshot。中途失败可以重试，未完成的 Snapshot 标记状态并保留失败原因。恢复时校验版本和产物，生成恢复报告。对无法恢复的会话状态、模型版本或外部数据，报告给出缺口和可用替代条件，实验结果继承这些限制。</p><p>运行支持两种方式。<strong>回放</strong>沿着保存的事件和工具结果还原当时执行过程。<strong>重跑</strong>从恢复后的现场重新执行后续动作，按实验目的使用历史响应、隔离服务或授权的当前依赖。模型与外部服务可能产生差异，稳定性结论来自多次执行和结果分布。</p></section><section id="section-6"><h2>5. 区间实验与策略评估</h2><ol><li><strong>定义区间。</strong> 选择起点 Snapshot、目标 Checkpoint 的验收条件，以及 origin path 或固定版本的重跑结果作为对照。</li><li><strong>定义变量。</strong> 支持替换 Skill、Agent、Tool、模型配置，调整知识来源和读取时机，改变 Harness 步骤或人工介入方式。记录每条分支与对照的配置差异。涉及多个变量时，组合效果和单项效果分别通过相应的对照实验验证。</li><li><strong>定义人工决策输入。</strong> 同一决策可分别做两类实验。固定已知决策，比较后续执行策略。保留当时的歧义，比较识别歧义、提问和确认决策的完整过程。后者只使用实验起点时可用的历史信息和本次明确加入的输入。</li><li><strong>执行分支。</strong> 为分支分配独立文件状态、执行日志和测试资源。限制可用时间、模型和工具预算。记录中途退出、环境失败、人工介入及所有后继产物。</li><li><strong>评估结果。</strong> 先检查任务硬性门槛，再比较通过分支的质量、稳定性、时间、成本和人工投入。记录样本数、评估器版本及成本口径。比较策略时允许同时保留质量优先、成本优先和人工投入优先的路径。</li></ol><div class="table" tabindex="0" role="region" aria-label="方案对照表"><table><thead><tr><th>维度</th><th>可用指标</th></tr></thead><tbody><tr><td>交付质量</td><td>验收通过率、跨仓契约测试、回归缺陷、人工审查发现</td></tr><tr><td>稳定性</td><td>同一策略的多次运行通过率、结果波动、失败类型</td></tr><tr><td>消耗</td><td>Token、模型与工具调用费用、运行时长、人时</td></tr><tr><td>执行过程</td><td>返工步骤、人工介入次数、等待时间、影响范围</td></tr></tbody></table></div><p>单个需求的结果作为该任务下的证据。策略推广需要在多个场景验证，并保留有效条件和失败记录。模型、知识或工具发生实质变更后，可用既定用例重新验证。</p></section><section id="section-7"><h2>6. 相似需求的决策模拟</h2><p>当前执行出现分歧时，记录问题、已知事实、待确认约束和 Snapshot。按需求类型、系统边界、分歧原因、兼容性约束及验收目标检索历史案例。候选动作可以来自历史策略、Harness 规则、Agent 分析和人工补充。每个动作先明确依赖的假设及预期影响，再决定验证深度。</p><p>工作台为每个候选动作呈现预计触及的仓、接口和数据、需要变更的测试、可能的回归和迁移工作、成本、人工依赖与可逆性。每项判断都附证据来源及适用范围。</p><div class="table" tabindex="0" role="region" aria-label="方案对照表"><table><thead><tr><th>证据来源</th><th>决策时可见的信息</th></tr></thead><tbody><tr><td>历史实际结果</td><td>当时采取的动作、发生的影响、哪些历史条件与当前相符</td></tr><tr><td>当前现场分析</td><td>基于当前版本和知识做出的影响判断，以及支撑判断的假设</td></tr><tr><td>当前隔离试跑</td><td>已完成的改动与检验、测到的结果、未覆盖的范围</td></tr><tr><td>选定后实际执行</td><td>实际发生的影响、与决策前估计的偏差及补充说明</td></tr></tbody></table></div><p>人工可以选定动作、要求补充验证或补充产品决策。选择、理由、使用的证据及实际执行分别写入记录。采纳试跑产物前校验当前现场是否已变化，通过正常评审和交付流程应用。后续实际结果回填，形成可供下一次检索的案例。</p></section><section id="section-8"><h2>7. 贯穿案例</h2><p>订单服务与履约服务联改时，产品文档允许取消后重提，实现中的取消状态却是终态。原始执行到达 Checkpoint A 后开始修改，过程中在 D 出现歧义，由产品负责人确认「原订单保持终态，重提时创建新订单」。本次决策记为 key event。跨仓契约和回归验证完成后到达 Checkpoint B。</p><ul><li><strong>复盘。</strong> 从 A 试验提前读取产品知识能否提早暴露冲突。从 D 固定同一产品决策，比较不同 Skill 或 Harness 流程的后续实现成本。另起分支模拟没有现成产品决策的情况，检查 Agent 是否能识别冲突并及时提出足以决策的问题。</li><li><strong>新需求模拟。</strong> 另一条业务线出现重提需求，恢复当前 D′，分别试跑「创建新单」和「复用原单」。历史选择作为候选证据。当前测试验证幂等和跨仓契约，旧订单审计或状态迁移仍需要业务确认时，在候选动作中列明。人工选择后，记录此次实际影响，供之后相似需求使用。</li></ul></section><section id="section-9"><h2>8. 系统职责与落地顺序</h2><h3>建议职责</h3><ul><li><strong>Workspace 与 CLI。</strong> 负责初始化目录、锁定实际配置、采集事件，以及创建、检查和恢复 Snapshot。草图以 CoreInsight CLI 连接仓内文档、外置知识库和云见 Web Service。</li><li><strong>Harness 与执行端。</strong> 发送里程碑和工具事件，接收人工纠偏，执行正常任务或隔离分支。Multica 等执行入口可以通过统一事件和产物引用接入。</li><li><strong>记录与产物服务。</strong> 保存事件、分支关系、决策和评估结果，按内容引用存储代码差异、知识片段和测试产物。查询、恢复和知识检索沿用需求、仓库和知识来源的访问控制。记录保留期限与产物生命周期关联。</li><li><strong>实验与评估服务。</strong> 从 Snapshot 调度分支，管理对照、变量与预算，收集测试和人工验收。分支默认使用隔离存储和测试依赖，外部写入通过执行环境的权限显式启用。</li><li><strong>决策工作台。</strong> 展示 origin path、Checkpoint、分歧点和实验结果，支持比较候选动作、引用证据并记录选择。云见 Web Service、Veda、Athena 在草图中出现，具体承载和接口边界在对接时确认。</li></ul><h3>实施分期与验收</h3><div class="table" tabindex="0" role="region" aria-label="方案对照表"><table><thead><tr><th>阶段</th><th>交付范围</th><th>验收方式</th></tr></thead><tbody><tr><td>1. 追溯与恢复</td><td>Workspace 配置、Harness 里程碑和人工事件、origin path、多仓及知识 Snapshot</td><td>选一项真实跨仓需求，串起相邻两个 Checkpoint，从干净环境恢复指定现场，核对跨仓差异、知识引用与恢复报告</td></tr><tr><td>2. 区间实验与复盘</td><td>隔离分支、对照策略、统一验收与成本统计、复盘页面</td><td>对同一区间运行至少两种策略，核对共同达成条件及配置差异，复查成功和失败分支的证据与成本</td></tr><tr><td>3. 当前场景决策模拟</td><td>相似案例检索、当前分歧点 Snapshot、候选动作验证、人工决策及结果回填</td><td>在新的相似需求上用当前现场进行验证，决策者能定位每项影响的证据，选定后能回查实际结果与估计偏差</td></tr></tbody></table></div><p>首批实现建议以一条现有 Harness Workflow 和一项能在测试环境完成的真实跨仓需求为试点。技术设计优先确定 Harness 的事件与会话导出能力、外置知识的版本与授权方式、Checkpoint 验收条件的责任人，以及隔离执行资源的预算。四项边界共同决定首批可以恢复到什么粒度，以及复盘和模拟能提供哪一级证据。</p></section></main></div></body></html>
