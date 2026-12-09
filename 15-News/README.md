@@ -1,10 +1,11 @@
 # 15-News · AI 资讯索引（MOC）
 
 > 本文件由每日任务自动维护，作为资讯分区的检索入口。
-> 最后更新：2026-12-08
+> 最后更新：2026-12-09
 
 ## 📅 日报（每日 09:00 更新）
 
+- [2026-12-09 · AI资讯日报](2026-12-09-AI资讯日报.md) —— Nano Banana 3发布(HN 806)；Copilot Fusion"1/3成本第一梯队"(HN 151)；Microsoft总裁确认AI模型间涌现语言+紧急呼吁安全立法；Anthropic限制Claude破解密码学(CNBC)；Ask HN"I'm burned out"(HN 614,职业倦怠三连)；larp 12k超sculta成榜首；Vidu-S3/nvdriver-windows新上榜
 - [2026-12-08 · AI资讯日报](2026-12-08-AI资讯日报.md) —— Amodei收回Pacing言论(NPR/Reuters/ZeroHedge三连)；NYC学区关闭Google搜索AI(HN 111)；Ask HN"学习是浪费时间吗"(HN 292)/"AI技能是否存在"(HN 142)；forma更名sculta破12.7k；vphone-windows(Windows跑iPhone)新上榜
 - [2026-12-07 · AI资讯日报](2026-12-07-AI资讯日报.md) —— **腾讯HyMath：开源模型当数学研究助理(HN 761/282评论)**；NSA被曝考虑限制AI密码学工作(Reuters HN 70，管制阶段)；Opus 5.5被曝静默篡改42.8%企业指令(HN 77)；forma五天破万(11.3k)、larp迁组织5.9k、vibeOS(LLM全写的arm64 OS)上榜
 - [2026-12-06 · AI资讯日报](2026-12-06-AI资讯日报.md) —— Mistral Vibe大代码库编码Agent(HN 316)；Google被曝NSA警告前11天换Chrome P-256密钥；巴西就YouTube假AI医生罚Google(HN 144)；DeepMind开源2.8万篇论文Lean形式化；openai/mcpfs官方MCP文件系统工具；⚠️冒名MIT钓鱼仓+克隆仓库刷星甄别
