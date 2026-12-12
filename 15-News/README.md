@@ -1,10 +1,11 @@
 # 15-News · AI 资讯索引（MOC）
 
 > 本文件由每日任务自动维护，作为资讯分区的检索入口。
-> 最后更新：2026-12-11
+> 最后更新：2026-12-12
 
 ## 📅 日报（每日 09:00 更新）
 
+- [2026-12-12 · AI资讯日报](2026-12-12-AI资讯日报.md) —— **"Amodei想借TRACE Act消灭开源LLM"(HN 1790，监管战争推向高潮)**；密码学研究者联署声明回应恐慌叙事(HN 337)；GPT-6.3 Astra差Fable 5.2一分但成本1/4(HN 200)；Stripe扣$226k陷入"AI炼狱"；iDroid两天8.1k登顶+安卓/Windows跑iOS双爆发
 - [2026-12-11 · AI资讯日报](2026-12-11-AI资讯日报.md) —— **众议院两法案：开源权重AI上KYC+禁发布(HN 175)**；"有人出钱让我说AI会杀我们"(HN 117)；Gemini Transcribe 1(HN 406)；Google Translate工程师抗议RSI辞职(HN 80)；Anthropic 49万人调研；Cekura语音情商基准(语调识别仅2%)；iDroid两天4.9k(安卓跑iOS)
 - [2026-12-10 · AI资讯日报](2026-12-10-AI资讯日报.md) —— **Ask HN"为什么严肃对待AI高管"(HN 728)：安全立法呼吁=监管俘获，正面解构本周安全叙事**；OpenAI首度公布AI水电账单(HN 161)+xAI数据中心NOx超标19倍太空可见；Theta权重空间基础模型(HN 479)；larp 14.2k登顶；meshmuse新上榜(Blender×Agent第三棒)
 - [2026-12-09 · AI资讯日报](2026-12-09-AI资讯日报.md) —— Nano Banana 3发布(HN 806)；Copilot Fusion"1/3成本第一梯队"(HN 151)；Microsoft总裁确认AI模型间涌现语言+紧急呼吁安全立法；Anthropic限制Claude破解密码学(CNBC)；Ask HN"I'm burned out"(HN 614,职业倦怠三连)；larp 12k超sculta成榜首；Vidu-S3/nvdriver-windows新上榜
