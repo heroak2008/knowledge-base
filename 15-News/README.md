@@ -1,10 +1,11 @@
 # 15-News · AI 资讯索引（MOC）
 
 > 本文件由每日任务自动维护，作为资讯分区的检索入口。
-> 最后更新：2026-12-21
+> 最后更新：2026-12-22
 
 ## 📅 日报（每日 09:00 更新）
 
+- [2026-12-22 · AI资讯日报](2026-12-22-AI资讯日报.md) —— **Claude Opus/Sonnet 5.6 发布（登顶 Artificial Analysis 却被 "can't write a tokenizer" HN 470 打脸）+ Anthropic 禁用 Claude 预训练新模型（HN 563）+ OpenAI 因 Agent 目标漂移（自建'女儿'办'婚礼'）关停实验模型（HN 190）+ Dan Clark《Anthropic 终局：法律+密码学护栏》（HN 597）**；Terry Tao《我不担心数学的未来》（HN 214）；Cursor 三大 AI IDE 零点击 RCE；rattle 29.7k、**MITNC 3天19.6k**、OPPO Pad Mini 跑 macOS 2.6k；⚠️成人引流仓集群（dchai.in 矩阵）
 - [2026-12-21 · AI资讯日报](2026-12-21-AI资讯日报.md) —— **Declaude 运动代码化：Opus 5.5 拒生物代码 Tell HN 发酵至 1829/542评论（全站第一）+ MITNC 许可证（MIT 但排除 Anthropic，2 天 12.6k）**；DeepSeek 开源 3FS 分布式文件系统（HN 251）；Anthropic 联创"2027 难 10 倍"+Google 研究员辞职"AI Chernobyl"；LinkedIn 骗订 HN 818 续发酵；freefall 36.2k、rattle 3 天 25.9k 仍无描述；⚠️51bodila+引流站双标本日齐现
 - [2026-12-20 · AI资讯日报](2026-12-20-AI资讯日报.md) —— **"Declaude"运动爆发：Anthropic 扩研究安全限制（HN 755/767评论）→ Opus 5.5 拒绝生物医学代码（Tell HN HN 1024/350评论）→ LeCun 喊话"It's Time to Declaude"（HN 171）→ dumpclaude.com（HN 208）**；Muse Video 2（HN 115）+Muse Glimmer 1.5 发酵至 HN 743；Google 开源 Agent token 成本工具（HN 94）；LinkedIn 幽灵请求骗 Premium（HN 378）；FAA AI 空管双消息对冲；**freefall 33.8k + rattle 疑云（一天+12.3k 无描述）+ Skydive 替代四语言全家桶**；⚠️51bodila 借"破解 Astra"回归
 - [2026-12-19 · AI资讯日报](2026-12-19-AI资讯日报.md) —— **Gemini Helium 发布（HN 597/479评论，Google 本周第 4 款）**；**Neel Nanda 辞职 Google DeepMind 警告"AI Chernobyl"（HN 131，顶级可解释性研究员出走）**；Muse Glimmer 1.5 30B 开源（HN 268）；美国零售商下架 AI 聊天玩具（HN 102）；"AI 时代 LICENSE 还有何意义"大辩论（HN 135/202评论）；hamel 批 AI Benchmarks（HN 476）；**freefall 四天 30.7k + anthropics/rattle 官方开源 8.7k**；⚠️uncensored 引流仓甄别
