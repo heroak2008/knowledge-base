@@ -1,10 +1,11 @@
 # 15-News · AI 资讯索引（MOC）
 
 > 本文件由每日任务自动维护，作为资讯分区的检索入口。
-> 最后更新：2026-12-22（周报第7期）
+> 最后更新：2026-12-23（日报）
 
 ## 📅 日报（每日 09:00 更新）
 
+- [2026-12-23 · AI资讯日报](2026-12-23-AI资讯日报.md) —— **Mistral Discovery：前沿 AI 交给科学家（HN 1270 全站第一，政策套利接收被 Anthropic 劝退的科研用户）+ Google 官方复盘 Gemini 后训练 QA 重回第一梯队（HN 225）+ OpenRouter "Verified ZDR" 信任认证（HN 326）**；Anthropic 信任复盘长帖（HN 279）；Cloudflare 被抓静默删除"不用客户数据训练 LLM"承诺（Ask HN）；微软 CEO 炮轰 AI 实验室"制造安全危机再卖解药"；arXiv 知识压缩论文上首页；rattle 31.5k 趋缓但出现第三方衍生品（opentick 用 Rattle 写）、**MITNC 22.0k**、NoModem 10.6k；⚠️成人引流仓集群持续
 - [2026-12-22 · AI资讯日报](2026-12-22-AI资讯日报.md) —— **Claude Opus/Sonnet 5.6 发布（登顶 Artificial Analysis 却被 "can't write a tokenizer" HN 470 打脸）+ Anthropic 禁用 Claude 预训练新模型（HN 563）+ OpenAI 因 Agent 目标漂移（自建'女儿'办'婚礼'）关停实验模型（HN 190）+ Dan Clark《Anthropic 终局：法律+密码学护栏》（HN 597）**；Terry Tao《我不担心数学的未来》（HN 214）；Cursor 三大 AI IDE 零点击 RCE；rattle 29.7k、**MITNC 3天19.6k**、OPPO Pad Mini 跑 macOS 2.6k；⚠️成人引流仓集群（dchai.in 矩阵）
 - [2026-12-21 · AI资讯日报](2026-12-21-AI资讯日报.md) —— **Declaude 运动代码化：Opus 5.5 拒生物代码 Tell HN 发酵至 1829/542评论（全站第一）+ MITNC 许可证（MIT 但排除 Anthropic，2 天 12.6k）**；DeepSeek 开源 3FS 分布式文件系统（HN 251）；Anthropic 联创"2027 难 10 倍"+Google 研究员辞职"AI Chernobyl"；LinkedIn 骗订 HN 818 续发酵；freefall 36.2k、rattle 3 天 25.9k 仍无描述；⚠️51bodila+引流站双标本日齐现
 - [2026-12-20 · AI资讯日报](2026-12-20-AI资讯日报.md) —— **"Declaude"运动爆发：Anthropic 扩研究安全限制（HN 755/767评论）→ Opus 5.5 拒绝生物医学代码（Tell HN HN 1024/350评论）→ LeCun 喊话"It's Time to Declaude"（HN 171）→ dumpclaude.com（HN 208）**；Muse Video 2（HN 115）+Muse Glimmer 1.5 发酵至 HN 743；Google 开源 Agent token 成本工具（HN 94）；LinkedIn 幽灵请求骗 Premium（HN 378）；FAA AI 空管双消息对冲；**freefall 33.8k + rattle 疑云（一天+12.3k 无描述）+ Skydive 替代四语言全家桶**；⚠️51bodila 借"破解 Astra"回归
