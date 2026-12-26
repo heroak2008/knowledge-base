@@ -1,10 +1,11 @@
 # 15-News · AI 资讯索引（MOC）
 
 > 本文件由每日任务自动维护，作为资讯分区的检索入口。
-> 最后更新：2026-12-25（日报）
+> 最后更新：2026-12-26（日报）
 
 ## 📅 日报（每日 09:00 更新）
 
+- [2026-12-26 · AI资讯日报](2026-12-26-AI资讯日报.md) —— **Ask HN"Anthropic 用 opt-out 轨迹建 RL 环境？"发酵至 HN 251/166评论（隐私政策逐条精读时代）**；AirDrop 零点击链发酵 HN 436（技术第一）；教皇圣诞文告点名 AI（HN 30）；LoyalAI 6.16GB 27B 三值端侧模型；Atlas 离线维基+端侧 Agent；Pydantic 可信 Agent 原语；**yetone/alma 1.2k→4.9k 一天爆发（agent harness GUI 旗手）**；新上榜：smooth（Rust Win11 任务栏）2.8k、webxtract（99KB 抽取模型）、hybrid-cls-v2（KV-Cache）；⚠️破甲/引流三仓占位（含直接针对 DSH 的 dsh-purge）
 - [2026-12-25 · AI资讯日报](2026-12-25-AI资讯日报.md) —— **黄仁勋宣布 Nvidia 将成"前沿 AI 模型公司"（HN 1071/651评论，全站第一，芯片霸权下场模型层）**；Loyal Puli 1.5（HN 144）+ Arlen-1"少限制"长时程模型（去对齐商品化）；Claude 开始大量拒做数学（政策链再添案例）；Anthropic 收费后锁号拒退款 PDF 证据包（HN 95）；AI 研究员自述"AI psychosis"（HN 48）；Meta AI 广告死循环（404media）；Google 官方承认 AI 搜索砍网站流量；美国白领岗位 -150 万；SEC 施压 Anthropic 把"AI"改称"SI"；**mitnc 24.1k 圣诞仍日涨 600、skyfall 1.9k→2.7k（本地 Agent 线最陡）**；新物种：Claude Code skill 仓（paywall-expert 1.1k）、agent harness GUI（yetone/alma 1.2k）+ skyphone（Rust 手机屏流给 ChatGPT 操控）1.1k；⚠️成人引流仓 2.0k + codex-jailbreak 破甲引流仓 1.6k
 - [2026-12-24 · AI资讯日报](2026-12-24-AI资讯日报.md) —— **"AI 安全终将走向反乌托邦吗"成全站第一（HN 512/418评论）——Declaude 从反抗公司升级为反抗治理本身 + Anthropic"影子 AI 公司"实验曝光（Agent 全自动经营公司，HN 89）+ Perplexity for Engineering**；Altman 呼吁联邦 AI 机构；Firecracker vs GVisor Agent 沙箱选型（HN 108）；HN 舆情追踪器走红（HN 334）；Jade 本地优先人机共笔工作区；**mitnc 23.5k 仍在涨**、skyfall 本地 macOS Agent 1.9k 新上榜、LEXUGE/robotic"屏蔽 Anthropic 网络"0.9k；中科院紫东太初 5.1 4B；⚠️盗版伪装仓 Lossless-Scaling-Desktop
 - [2026-12-23 · AI资讯日报](2026-12-23-AI资讯日报.md) —— **Mistral Discovery：前沿 AI 交给科学家（HN 1270 全站第一，政策套利接收被 Anthropic 劝退的科研用户）+ Google 官方复盘 Gemini 后训练 QA 重回第一梯队（HN 225）+ OpenRouter "Verified ZDR" 信任认证（HN 326）**；Anthropic 信任复盘长帖（HN 279）；Cloudflare 被抓静默删除"不用客户数据训练 LLM"承诺（Ask HN）；微软 CEO 炮轰 AI 实验室"制造安全危机再卖解药"；arXiv 知识压缩论文上首页；rattle 31.5k 趋缓但出现第三方衍生品（opentick 用 Rattle 写）、**MITNC 22.0k**、NoModem 10.6k；⚠️成人引流仓集群持续
