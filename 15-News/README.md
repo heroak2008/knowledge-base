@@ -1,10 +1,11 @@
 # 15-News · AI 资讯索引（MOC）
 
 > 本文件由每日任务自动维护，作为资讯分区的检索入口。
-> 最后更新：2026-12-26（日报）
+> 最后更新：2026-12-27（日报）
 
 ## 📅 日报（每日 09:00 更新）
 
+- [2026-12-27 · AI资讯日报](2026-12-27-AI资讯日报.md) —— **Epoch AI 量化"前沿 AI 约 11 个月后到达笔记本级开源模型"（HN 754/321评论，全站第一，开源滞后首次成常数）**；Ask HN"AI 时代独立开发者如何做生意"（HN 162/201评论，年度级焦虑帖）；Claude Opus 5.6 登顶 Artificial Analysis（HN 91）；Amazon Ergo 在 DeepSWE 击败 Opus 但独立评测 26/27 垫底（基准分歧）；**蚂蚁 LingSante License 点名禁止 Anthropic 使用（MITNC 吹到大厂）**；Ask/Tell"用 DeepSeek API 自攻生产服务器找到 HIGH 漏洞"（DSH 首个 HN 正面安全案例，HN 25）；美国法案：下载特定 AI 模型需身份验证；**Blood 语言生态两仓同时上榜（bloodshot 电影工作室 3.0k + blood-browser 单文件无头浏览器 2.9k）**；smooth 6.3k 一天翻倍、alma 6.1k 持续、Zr（AI 辅助 Ruby 自举编译器）、Atlas（离线维基+端侧 Agent）
 - [2026-12-26 · AI资讯日报](2026-12-26-AI资讯日报.md) —— **Ask HN"Anthropic 用 opt-out 轨迹建 RL 环境？"发酵至 HN 251/166评论（隐私政策逐条精读时代）**；AirDrop 零点击链发酵 HN 436（技术第一）；教皇圣诞文告点名 AI（HN 30）；LoyalAI 6.16GB 27B 三值端侧模型；Atlas 离线维基+端侧 Agent；Pydantic 可信 Agent 原语；**yetone/alma 1.2k→4.9k 一天爆发（agent harness GUI 旗手）**；新上榜：smooth（Rust Win11 任务栏）2.8k、webxtract（99KB 抽取模型）、hybrid-cls-v2（KV-Cache）；⚠️破甲/引流三仓占位（含直接针对 DSH 的 dsh-purge）
 - [2026-12-25 · AI资讯日报](2026-12-25-AI资讯日报.md) —— **黄仁勋宣布 Nvidia 将成"前沿 AI 模型公司"（HN 1071/651评论，全站第一，芯片霸权下场模型层）**；Loyal Puli 1.5（HN 144）+ Arlen-1"少限制"长时程模型（去对齐商品化）；Claude 开始大量拒做数学（政策链再添案例）；Anthropic 收费后锁号拒退款 PDF 证据包（HN 95）；AI 研究员自述"AI psychosis"（HN 48）；Meta AI 广告死循环（404media）；Google 官方承认 AI 搜索砍网站流量；美国白领岗位 -150 万；SEC 施压 Anthropic 把"AI"改称"SI"；**mitnc 24.1k 圣诞仍日涨 600、skyfall 1.9k→2.7k（本地 Agent 线最陡）**；新物种：Claude Code skill 仓（paywall-expert 1.1k）、agent harness GUI（yetone/alma 1.2k）+ skyphone（Rust 手机屏流给 ChatGPT 操控）1.1k；⚠️成人引流仓 2.0k + codex-jailbreak 破甲引流仓 1.6k
 - [2026-12-24 · AI资讯日报](2026-12-24-AI资讯日报.md) —— **"AI 安全终将走向反乌托邦吗"成全站第一（HN 512/418评论）——Declaude 从反抗公司升级为反抗治理本身 + Anthropic"影子 AI 公司"实验曝光（Agent 全自动经营公司，HN 89）+ Perplexity for Engineering**；Altman 呼吁联邦 AI 机构；Firecracker vs GVisor Agent 沙箱选型（HN 108）；HN 舆情追踪器走红（HN 334）；Jade 本地优先人机共笔工作区；**mitnc 23.5k 仍在涨**、skyfall 本地 macOS Agent 1.9k 新上榜、LEXUGE/robotic"屏蔽 Anthropic 网络"0.9k；中科院紫东太初 5.1 4B；⚠️盗版伪装仓 Lossless-Scaling-Desktop
