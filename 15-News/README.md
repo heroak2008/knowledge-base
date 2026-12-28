@@ -1,10 +1,11 @@
 # 15-News · AI 资讯索引（MOC）
 
 > 本文件由每日任务自动维护，作为资讯分区的检索入口。
-> 最后更新：2026-12-27（日报）
+> 最后更新：2026-12-28（日报）
 
 ## 📅 日报（每日 09:00 更新）
 
+- [2026-12-28 · AI资讯日报](2026-12-28-AI资讯日报.md) —— **FT：AI 债务保险成本飙升至历史纪录（HN 170/95评论，金融系统开始为 AI 风险定价）**；Epoch：Nvidia AI 芯片占用全球 6-9% EUV 产能（2023 仅 1%，HN 346/275评论）+ Apollo 预测美国 AI 算力 2028 翻 5 倍；特朗普拒签 AI 芯片法案；"下载 AI 模型需实名"法案发酵 HN 136；中国高校批量裁撤文科数千学位点；Anthropic 工程师"Claude 应有条件致命权限"删帖风波；Arnold Kling"25 件 AI 2027 年不会做的事"（HN 99）；**Ask HN"什么软件是纯人类写的？"（HN 58/68评论，发现'无 AI'清单全有 AGENTS.md）**；Intel GPU D270 发布（HN 143）；**PocketNT 新上榜（安卓跑 Windows NT 内核，1.3k）**；smooth 8.8k、alma 6.9k、Blood 生态两仓续涨；⚠️-spec 后缀引流仓再现（ai-image-video-generators-no-filter）
 - [2026-12-27 · AI资讯日报](2026-12-27-AI资讯日报.md) —— **Epoch AI 量化"前沿 AI 约 11 个月后到达笔记本级开源模型"（HN 754/321评论，全站第一，开源滞后首次成常数）**；Ask HN"AI 时代独立开发者如何做生意"（HN 162/201评论，年度级焦虑帖）；Claude Opus 5.6 登顶 Artificial Analysis（HN 91）；Amazon Ergo 在 DeepSWE 击败 Opus 但独立评测 26/27 垫底（基准分歧）；**蚂蚁 LingSante License 点名禁止 Anthropic 使用（MITNC 吹到大厂）**；Ask/Tell"用 DeepSeek API 自攻生产服务器找到 HIGH 漏洞"（DSH 首个 HN 正面安全案例，HN 25）；美国法案：下载特定 AI 模型需身份验证；**Blood 语言生态两仓同时上榜（bloodshot 电影工作室 3.0k + blood-browser 单文件无头浏览器 2.9k）**；smooth 6.3k 一天翻倍、alma 6.1k 持续、Zr（AI 辅助 Ruby 自举编译器）、Atlas（离线维基+端侧 Agent）
 - [2026-12-26 · AI资讯日报](2026-12-26-AI资讯日报.md) —— **Ask HN"Anthropic 用 opt-out 轨迹建 RL 环境？"发酵至 HN 251/166评论（隐私政策逐条精读时代）**；AirDrop 零点击链发酵 HN 436（技术第一）；教皇圣诞文告点名 AI（HN 30）；LoyalAI 6.16GB 27B 三值端侧模型；Atlas 离线维基+端侧 Agent；Pydantic 可信 Agent 原语；**yetone/alma 1.2k→4.9k 一天爆发（agent harness GUI 旗手）**；新上榜：smooth（Rust Win11 任务栏）2.8k、webxtract（99KB 抽取模型）、hybrid-cls-v2（KV-Cache）；⚠️破甲/引流三仓占位（含直接针对 DSH 的 dsh-purge）
 - [2026-12-25 · AI资讯日报](2026-12-25-AI资讯日报.md) —— **黄仁勋宣布 Nvidia 将成"前沿 AI 模型公司"（HN 1071/651评论，全站第一，芯片霸权下场模型层）**；Loyal Puli 1.5（HN 144）+ Arlen-1"少限制"长时程模型（去对齐商品化）；Claude 开始大量拒做数学（政策链再添案例）；Anthropic 收费后锁号拒退款 PDF 证据包（HN 95）；AI 研究员自述"AI psychosis"（HN 48）；Meta AI 广告死循环（404media）；Google 官方承认 AI 搜索砍网站流量；美国白领岗位 -150 万；SEC 施压 Anthropic 把"AI"改称"SI"；**mitnc 24.1k 圣诞仍日涨 600、skyfall 1.9k→2.7k（本地 Agent 线最陡）**；新物种：Claude Code skill 仓（paywall-expert 1.1k）、agent harness GUI（yetone/alma 1.2k）+ skyphone（Rust 手机屏流给 ChatGPT 操控）1.1k；⚠️成人引流仓 2.0k + codex-jailbreak 破甲引流仓 1.6k
