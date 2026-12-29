@@ -1,10 +1,11 @@
 # 15-News · AI 资讯索引（MOC）
 
 > 本文件由每日任务自动维护，作为资讯分区的检索入口。
-> 最后更新：2026-12-28（日报）
+> 最后更新：2026-12-29（日报）
 
 ## 📅 日报（每日 09:00 更新）
 
+- [2026-12-29 · AI资讯日报](2026-12-29-AI资讯日报.md) —— **Hinton 呼吁禁止开源权重（HN 260/352评论，与 12/28 Fortune"反监管俘获"正面对撞）+ Ask HN"I'm Exhausted"1998分/831评论全站第一（开发者集体疲惫情绪极值）**；The Mind of a DeepSeek Engineer（HN 259/140评论）；Tell HN"I am still not convinced"（HN 248/214评论，预测回归"cursor式平衡"）；Mistral AI 披露数据泄露要求轮换凭证（HN 143）；Nadella 承认"不确定 AI 真的改善人们的生活"；Royal Society"AI in 2050"（HN 181）；**smooth 五天破万 10.7k、alma 7.7k、Blood 生态四仓连榜**；中文项目 homelab-os（OpenWrt 网关控制台）1.1k 新上榜；⚠️Terminus（fork/star≈1/3、无描述、has_issues=false）疑似刷星不收录
 - [2026-12-28 · AI资讯日报](2026-12-28-AI资讯日报.md) —— **FT：AI 债务保险成本飙升至历史纪录（HN 170/95评论，金融系统开始为 AI 风险定价）**；Epoch：Nvidia AI 芯片占用全球 6-9% EUV 产能（2023 仅 1%，HN 346/275评论）+ Apollo 预测美国 AI 算力 2028 翻 5 倍；特朗普拒签 AI 芯片法案；"下载 AI 模型需实名"法案发酵 HN 136；中国高校批量裁撤文科数千学位点；Anthropic 工程师"Claude 应有条件致命权限"删帖风波；Arnold Kling"25 件 AI 2027 年不会做的事"（HN 99）；**Ask HN"什么软件是纯人类写的？"（HN 58/68评论，发现'无 AI'清单全有 AGENTS.md）**；Intel GPU D270 发布（HN 143）；**PocketNT 新上榜（安卓跑 Windows NT 内核，1.3k）**；smooth 8.8k、alma 6.9k、Blood 生态两仓续涨；⚠️-spec 后缀引流仓再现（ai-image-video-generators-no-filter）
 - [2026-12-27 · AI资讯日报](2026-12-27-AI资讯日报.md) —— **Epoch AI 量化"前沿 AI 约 11 个月后到达笔记本级开源模型"（HN 754/321评论，全站第一，开源滞后首次成常数）**；Ask HN"AI 时代独立开发者如何做生意"（HN 162/201评论，年度级焦虑帖）；Claude Opus 5.6 登顶 Artificial Analysis（HN 91）；Amazon Ergo 在 DeepSWE 击败 Opus 但独立评测 26/27 垫底（基准分歧）；**蚂蚁 LingSante License 点名禁止 Anthropic 使用（MITNC 吹到大厂）**；Ask/Tell"用 DeepSeek API 自攻生产服务器找到 HIGH 漏洞"（DSH 首个 HN 正面安全案例，HN 25）；美国法案：下载特定 AI 模型需身份验证；**Blood 语言生态两仓同时上榜（bloodshot 电影工作室 3.0k + blood-browser 单文件无头浏览器 2.9k）**；smooth 6.3k 一天翻倍、alma 6.1k 持续、Zr（AI 辅助 Ruby 自举编译器）、Atlas（离线维基+端侧 Agent）
 - [2026-12-26 · AI资讯日报](2026-12-26-AI资讯日报.md) —— **Ask HN"Anthropic 用 opt-out 轨迹建 RL 环境？"发酵至 HN 251/166评论（隐私政策逐条精读时代）**；AirDrop 零点击链发酵 HN 436（技术第一）；教皇圣诞文告点名 AI（HN 30）；LoyalAI 6.16GB 27B 三值端侧模型；Atlas 离线维基+端侧 Agent；Pydantic 可信 Agent 原语；**yetone/alma 1.2k→4.9k 一天爆发（agent harness GUI 旗手）**；新上榜：smooth（Rust Win11 任务栏）2.8k、webxtract（99KB 抽取模型）、hybrid-cls-v2（KV-Cache）；⚠️破甲/引流三仓占位（含直接针对 DSH 的 dsh-purge）
