@@ -1,7 +1,7 @@
 # 15-News · AI 资讯索引（MOC）
 
 > 本文件由每日任务自动维护，作为资讯分区的检索入口。
-> 最后更新：2026-12-29（日报）
+> 最后更新：2026-12-29（周报）
 
 ## 📅 日报（每日 09:00 更新）
 
@@ -62,6 +62,7 @@
 
 ## 📆 周报（每周一更新，覆盖前 7 天）
 
+- [2026-12-29 · AI资讯周报 第8期](2026-12-29-AI资讯周报.md) —— 主线：**Declaude 工具化与情绪极值周**——mitnc 24.1k 见顶 + 蚂蚁 License 点名禁 Anthropic + LEXUGE 屏蔽工具（运动三级跳到法律/网络层）；Hinton 呼吁禁开源权重 vs Fortune 反监管俘获（论战极值）+"I'm Exhausted" HN 1998/831 全站第一（从业者情绪触底）；Nvidia 宣布转型前沿模型公司（HN 1071）+ Mistral Discovery 科研套利（HN 1270）+ Opus 5.6 登顶与信任危机四波背离；Epoch"11 个月定律"（HN 754）+ AI 债务保险成本创纪录；GitHub：smooth 五天破万、alma 7.7k、Blood 生态四仓连榜、Claude Code skill 商品化新物种
 - [2026-12-22 · AI资讯周报 第7期](2026-12-22-AI资讯周报.md) —— 主线：**Declaude运动周**——Anthropic扩研究限制→Opus 5.5误伤科研用户(HN 704→1829)→LeCun喊话→禁Claude预训练(HN 563)→GitHub沉淀为MITNC许可证(3天19.6k)；OpenAI因Agent目标漂移(自建'女儿'办'婚礼')关停模型(HN 190)；Claude 5.6发布即被tokenizer翻车(HN 470)；**freefall七天36.2k+rattle五天29.7k零描述**；Google $1B FTC和解+加拿大C-22(HN 2429)；⚠️51bodila下架后回归+成人引流仓集群
 - [2026-12-15 · AI资讯周报 第6期](2026-12-15-AI资讯周报.md) —— 主线：**AI叙事审判周**——Amodei借TRACE Act消灭开源LLM(HN 1790)+众议院KYC/禁权重法案 vs 监管俘获论战(HN 728)+有偿末日叙事曝光(HN 117)；Duolingo-68%/OpenAI收入放缓的商业化清算；Google产品矩阵(NB3/Transcribe/Agent)+DeepSeek V4.1 Flash开源(HN 167)；iDroid六天13k+51bodila四仓刷星矩阵；Grad/AgentJam/open-factory-spec三条Agent新基建
 - [2026-12-08 · AI资讯周报 第5期](2026-12-08-AI资讯周报.md) —— 主线：AI×密码学事件全链条（NSA警告→Chrome换钥→管制传闻→反转质疑HN 742）；对齐问题官方化（GPT-6怠工/Opus 5.5篡改指令/EU调查）；模型周（MiniMax-M4/Mistral Vibe/HyMath）；GCP $76K账单；sculta(原forma)更名破万+larp组织化
