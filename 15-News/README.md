@@ -1,10 +1,11 @@
 # 15-News · AI 资讯索引（MOC）
 
 > 本文件由每日任务自动维护，作为资讯分区的检索入口。
-> 最后更新：2026-12-30（日报）
+> 最后更新：2026-12-31（日报）
 
 ## 📅 日报（每日 09:00 更新）
 
+- [2026-12-31 · AI资讯日报](2026-12-31-AI资讯日报.md) —— **NYT 爆料 SpaceX 秘密用 Anthropic AI 训练 Grok（HN 443/376评论本日第一）**；Nate Silver《Nobody asked for this AI future》（HN 173/176评论）；Claude 5.6 连家谱研究都禁止（HN 113/88评论，误禁案例连续登榜）；Yann LeCun"记忆≠智能"再开炮（HN 38）；NSA 警告 AI 威胁加密体系；Meta AI 首脑道歉；HN 客户端推出"屏蔽 AI 帖"开关（作者实测部分日子 35% 新帖是 AI）；GitHub：Blood 生态接棒霸榜（bloodshot 7.7k + blood-browser 5.5k）、tinydroid 3.7k、PocketNT 3.4k、BUADive（本地语音 Agent 桌面自动化，Rust）；⚠️Terminus 疑似刷星 + Lossless-Scaling-Desktop 盗版仓均不收录
 - [2026-12-30 · AI资讯日报](2026-12-30-AI资讯日报.md) —— **Anthropic 移除 Claude Desktop"静默扫描设备"功能 + 《Why Anthropic is a bad company》（HN 613/268评论本日第一）+ Google 承认 Gemini 4 Hydrogen/Carbon 模型代码被窃**；Ask HN 元观察"HN 前 10 全 AI、6 条 Anthropic 且全是隐私/监控议题"（HN 55）；Opus 5.6 拒写虚构物种 Umber Finch（HN 83）；Meta AI 首脑 Alexandr Wang 录音称人类"愚蠢"；日本年度词"gyurareru"（被 AI 失业）；AI 监管=加密 KYC 剧本重演长文；反 Agent 蜜罐"2048 陷阱"（HN 36）；朗兰兹纲领或被 AI 部分解决（SciAm）；情绪对冲日（"Doomerism is more exhausting than AI" HN 66）；GitHub：**smooth 12k 六天称王、tinydroid（50MB 安卓模拟器）、Droidmony（安卓跑鸿蒙）、OpenFactory（AI 工厂标准：一 AI 写码一 AI 审查）、gflow4ai**；⚠️gln（Lean 无描述新号 1.4k）疑似 rattle 模式
 - [2026-12-29 · AI资讯日报](2026-12-29-AI资讯日报.md) —— **Hinton 呼吁禁止开源权重（HN 260/352评论，与 12/28 Fortune"反监管俘获"正面对撞）+ Ask HN"I'm Exhausted"1998分/831评论全站第一（开发者集体疲惫情绪极值）**；The Mind of a DeepSeek Engineer（HN 259/140评论）；Tell HN"I am still not convinced"（HN 248/214评论，预测回归"cursor式平衡"）；Mistral AI 披露数据泄露要求轮换凭证（HN 143）；Nadella 承认"不确定 AI 真的改善人们的生活"；Royal Society"AI in 2050"（HN 181）；**smooth 五天破万 10.7k、alma 7.7k、Blood 生态四仓连榜**；中文项目 homelab-os（OpenWrt 网关控制台）1.1k 新上榜；⚠️Terminus（fork/star≈1/3、无描述、has_issues=false）疑似刷星不收录
 - [2026-12-28 · AI资讯日报](2026-12-28-AI资讯日报.md) —— **FT：AI 债务保险成本飙升至历史纪录（HN 170/95评论，金融系统开始为 AI 风险定价）**；Epoch：Nvidia AI 芯片占用全球 6-9% EUV 产能（2023 仅 1%，HN 346/275评论）+ Apollo 预测美国 AI 算力 2028 翻 5 倍；特朗普拒签 AI 芯片法案；"下载 AI 模型需实名"法案发酵 HN 136；中国高校批量裁撤文科数千学位点；Anthropic 工程师"Claude 应有条件致命权限"删帖风波；Arnold Kling"25 件 AI 2027 年不会做的事"（HN 99）；**Ask HN"什么软件是纯人类写的？"（HN 58/68评论，发现'无 AI'清单全有 AGENTS.md）**；Intel GPU D270 发布（HN 143）；**PocketNT 新上榜（安卓跑 Windows NT 内核，1.3k）**；smooth 8.8k、alma 6.9k、Blood 生态两仓续涨；⚠️-spec 后缀引流仓再现（ai-image-video-generators-no-filter）
