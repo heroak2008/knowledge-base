@@ -12,12 +12,14 @@ status: active
 
 ## 交付物索引
 ### 02 ai-native工作台
-- [[../50-Docs/02 ai-native工作台/CoreALM-Next系统设计方案|系统设计方案]]（18模块与平台边界）
-- [[../50-Docs/02 ai-native工作台/CoreALM-Next功能模块划分|功能模块划分]]
+- [[../50-Docs/02 ai-native工作台/CoreALM-Next系统设计方案|系统设计方案]]（18模块与平台边界；2026-12-31 v1.19 纳入双模式治理等级）
+- [[../50-Docs/02 ai-native工作台/CoreALM-Next双模式治理等级设计|双模式治理等级设计]]（2026-12-31 新增 v0.3：正式/探索空间、自建Issue、小队快照、空间角色、两套度量、发布评审晋级；已并入系统设计 v1.19）
+- [[../50-Docs/02 ai-native工作台/CoreALM-Next功能模块划分|功能模块划分]]（模块责任田，v1.19）
 - [[../50-Docs/02 ai-native工作台/CoreALM-Next builtin接入建设任务清单|builtin接入建设任务清单]]
 - [[../50-Docs/02 ai-native工作台/SDD工具链系统化方案|SDD工具链系统化方案]]（2026-11-23 新增草案：三通道/六层/十三组件/三期路线，十条一线反馈的系统性解法；已确认 SDD 工具链为独立工具链，以斜杠命令（如 /spec-init）+ Skill 包 + MCP 服务（sdd-skills / sdd-mcp）发布、由 CodeAgent CLI 命令触发、无独立 SDD CLI，引导优先走 CoreALM-Next、本地单独跑保留；平台经 M5 资产登记、M17 镜像预装、M18 基线、M4 断点转决策包接入，不新增模块）
   - 可视化版：[[../50-Docs/02 ai-native工作台/SDD工具链系统化方案.html|方案 A 系统化方案.html]]（12 图：7 张 PlantUML UML + 5 个 HTML 图示；开头有真实变更的终端走读和前后耗时对比）· [[../50-Docs/02 ai-native工作台/SDD工具链与CoreALM-Next结合方案.html|方案 B 与 CoreALM-Next 结合.html]]（9 图：5 张 PlantUML UML + 4 个 HTML 图示；定位边界/两种运行模式/事实归属/MCP 工具面·事件面·决策包契约/组件↔模块映射/对齐表/演进路线）
 - [[../50-Docs/02 ai-native工作台/CoreALM-Next 可追溯与可实验方案|可追溯与可实验方案]]（2026-12-08 录入：Workspace/Checkpoint/origin path/Snapshot 主链路，事后复盘与当前决策模拟两种场景，区间实验与策略评估、相似需求决策模拟、三阶段落地；配 [[../50-Docs/02 ai-native工作台/CoreALM-Next-整体方案图.svg|整体方案图 SVG]] 与 [[../50-Docs/02 ai-native工作台/CoreALM-Next 可追溯与可实验方案.html|HTML 版]]，Excalidraw 草图源在同目录 CoreALM-Next可追溯可实验方案草图.md）
+- [[../50-Docs/02 ai-native工作台/Orca与Multica融合分析|Orca与Multica融合分析]]（2026-12-31 草案 v0.2：三条路径对比，建议"复用 Multica 源码 + daemon 内吸收 Orca 四项设计（ACP 通用化/git 回退检查点/结构化 journal/PTY 兜底）"，不嵌入 orcad；v0.2 新增第 8 节"人工接管与交还"专题：Multica 统筹 + 原生接管型 attempt + agent CLI 会话 resume 作上下文桥，Orca 定位为探索空间可选接管工作台；含 5 阶段路线与 9 项待确认；源码解剖见 [[../20-Vendors/Orca源码解剖|Orca源码解剖]]、[[../20-Vendors/Multica源码解剖|Multica源码解剖]]；功能视角见 [[../20-Vendors/Orca功能详解|Orca功能详解]]）
 
 ### 03 知识工程
 - [[../50-Docs/03 知识工程/AI原生研发作业知识工程实施方案|知识工程实施方案]]（来源/装配/消费/治理主合同）
@@ -38,6 +40,7 @@ status: active
 | 2026-11-13 | 知识自进化引入 SkillOpt 作为 KE 治理的执行引擎，不新增第19模块 | [[../50-Docs/03 知识工程/SkillOpt融合分析|SkillOpt融合分析]] |
 | 2026-11-17 | "我的工作"目标态=决策收件箱（Agent执行/人决策），自动化分级 L1-L4 演进，每级可回退 | [[../50-Docs/02 ai-native工作台/我的工作演进-决策收件箱与自动化分级|决策收件箱设计]] |
 | 2026-11-13 | WeLink定位为通知通道（一期）+ 分级受控交互通道（二期，低风险操作原地回复、高风险跳转），通道不是事实源；新增BUILTIN-07接入任务 | [[../50-Docs/02 ai-native工作台/CoreALM-Next系统设计方案|系统设计方案§6.5]] |
+| 2026-12-31 | （待评审）Multica 复用适配方式建议定为"复用源码 fork + daemon 内吸收 Orca 设计"，orcad 不整体嵌入，Orca orchestration 不引入，M4 执行状态唯一权威为 agent_task_queue | [[../50-Docs/02 ai-native工作台/Orca与Multica融合分析|Orca与Multica融合分析§0/§3]] |
 
 ## 相关概念卡
 - [[../70-Knowledge/任务续作与现场隔离|任务续作与现场隔离]]
