@@ -1,10 +1,11 @@
 # 15-News · AI 资讯索引（MOC）
 
 > 本文件由每日任务自动维护，作为资讯分区的检索入口。
-> 最后更新：2027-01-01（月报）
+> 最后更新：2027-01-02（日报）
 
 ## 📅 日报（每日 09:00 更新）
 
+- [2027-01-02 · AI资讯日报](2027-01-02-AI资讯日报.md) —— **Codex Desktop 被曝关闭 analytics 仍外发原始 Git diff（HN 970 本日第一）**+Anthropic 承认"无意"把聊天/位置数据发给 Sift（HN 59）+Claude 反欺诈模块内置反逆向 prompt injection（大厂桌面端信任危机蔓延）；River-1-Base 发布次日热度反增（HN 1076/263评论）；Grok 5 AA 得 60 挤进第一梯队；vLLM-Router Agent 感知调度；Ask HN"如何避免 AI 锁定"（HN 206/214评论）；18KB 纯 C 语音检测论文（HN 123）；GitHub：tinydroid 5.4k、wet-pixels 5.3k、Droidmony 3.6k、nobody 1.3k、Kaban（窗口即 profile 的 Mac 浏览器）1.24k、not-just-x 1.2k；⚠️gln（Lean 零描述 fork 658 异常）与 jinsb（含糊注入工具）均不推荐
 - [2027-01-01 · AI资讯日报](2027-01-01-AI资讯日报.md) —— **River-1-Base：2.66T 参数开源权重模型（HN 541/127评论，开源追平闭源分水岭）**；Ask HN"如何解释 Anthropic 一连串不受欢迎的决定"（杀人言论+桌面端疑似间谍测试+护栏误禁，HN 43/53评论）；Suleyman 2027 年 15 条预测（"人类最大挑战"，HN 67）；Google 把同意当"减速带" $1B 误判（HN 95）；AI 审计科研论文边界之问（Science，HN 114）；西班牙首例 AI 网络攻击逮捕；GitHub：tinydroid 4.4k（50MB 内存安卓模拟器）、PocketNT 4.3k、wet-pixels 3.9k（像素美术"被解决"）、Droidmony 3.3k（安卓跑鸿蒙）、nobody 单文件数字人；⚠️Lossless-Scaling-Desktop 盗版仓不收录
 - [2026-12-31 · AI资讯日报](2026-12-31-AI资讯日报.md) —— **NYT 爆料 SpaceX 秘密用 Anthropic AI 训练 Grok（HN 443/376评论本日第一）**；Nate Silver《Nobody asked for this AI future》（HN 173/176评论）；Claude 5.6 连家谱研究都禁止（HN 113/88评论，误禁案例连续登榜）；Yann LeCun"记忆≠智能"再开炮（HN 38）；NSA 警告 AI 威胁加密体系；Meta AI 首脑道歉；HN 客户端推出"屏蔽 AI 帖"开关（作者实测部分日子 35% 新帖是 AI）；GitHub：Blood 生态接棒霸榜（bloodshot 7.7k + blood-browser 5.5k）、tinydroid 3.7k、PocketNT 3.4k、BUADive（本地语音 Agent 桌面自动化，Rust）；⚠️Terminus 疑似刷星 + Lossless-Scaling-Desktop 盗版仓均不收录
 - [2026-12-30 · AI资讯日报](2026-12-30-AI资讯日报.md) —— **Anthropic 移除 Claude Desktop"静默扫描设备"功能 + 《Why Anthropic is a bad company》（HN 613/268评论本日第一）+ Google 承认 Gemini 4 Hydrogen/Carbon 模型代码被窃**；Ask HN 元观察"HN 前 10 全 AI、6 条 Anthropic 且全是隐私/监控议题"（HN 55）；Opus 5.6 拒写虚构物种 Umber Finch（HN 83）；Meta AI 首脑 Alexandr Wang 录音称人类"愚蠢"；日本年度词"gyurareru"（被 AI 失业）；AI 监管=加密 KYC 剧本重演长文；反 Agent 蜜罐"2048 陷阱"（HN 36）；朗兰兹纲领或被 AI 部分解决（SciAm）；情绪对冲日（"Doomerism is more exhausting than AI" HN 66）；GitHub：**smooth 12k 六天称王、tinydroid（50MB 安卓模拟器）、Droidmony（安卓跑鸿蒙）、OpenFactory（AI 工厂标准：一 AI 写码一 AI 审查）、gflow4ai**；⚠️gln（Lean 无描述新号 1.4k）疑似 rattle 模式
